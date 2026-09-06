@@ -1,13 +1,11 @@
-from config import (
-    CONTEXT_AFTER,
-    CONTEXT_BEFORE,
-)
 
 from models import (
     ExtractFragment,
     SearchResultSet,
 )
 
+CONTEXT_BEFORE = 0
+CONTEXT_AFTER = 0
 
 # ==========================================================
 # MATCHING
